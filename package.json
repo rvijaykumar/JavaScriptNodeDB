@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@types/jest": "^23.3.10",
-    "aws-sdk": "2.573.0",
+    "aws-sdk": "2.1693.0",
     "eslint": "^6.6.0",
     "node-jre": "^0.2.3",
     "serverless": "^1.57.0",
